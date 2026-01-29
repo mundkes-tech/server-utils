@@ -1,0 +1,15 @@
+{
+  "name": "@mohilmundke/server-utils",
+  "version": "1.0.0",
+  "description": "Simple backend helpers for daily use",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup"
+  },
+  "keywords": ["backend", "utils", "node", "nextjs"],
+  "author": "Mohil Mundke",
+  "license": "MIT"
+}
